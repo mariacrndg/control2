@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>LanCha</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<style>
+    body {  
+        background-color:#D9D8D2 ; 
+        color: #0D2602; 
+         margin: 0;
+         font-family: Arial;
+    }
+    header {
+         background: linear-gradient(135deg, #788C4D, #8FA65D); 
+        color: #D9D8D2;
+        padding: 20px;
+        text-align: center;
+    }
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        margin: 0 15px;
+        color: #0D2602;
+        text-decoration: none;
+    }
+    .here {
+    color: #D9D8D2; /* красный */
+    font-weight: bold;
+    }
+    main {
+            padding: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+     }
+     .tea-img {
+            width: 200px;
+            height: 200px;
+            display: inline-block;
+            margin: 10px;
+     }
+     .tea-card {
+    display: inline-block;
+    width: 200px;
+    margin: 10px;
+    text-align: center;
+    vertical-align: top;
+    }
+    footer {
+            background: #5A6B3D;
+            color: #D9D8D2;
+            text-align: center;
+            padding: 20px;
+        }
+</style>
+<body>
+     <header>
+        <h1>LanCha Tea Shop</h1>
+        <nav>
+             <a href="index.html#about" >О нас</a>
+            <a href="tea.html" class="here">Чай</a>
+            <a href="accessories.html">Посуда</a>
+            <a href="order.html">Сделать заказ</a>
+            <a href="contacts.html">Лицензия</a>
+            <a href="https://en.chnmuseum.cn/" target="_blank">Партнёры</a>
+            <a href="index.html">На главную страницу</a>
+            
+        </nav>
+    </header>  
+    <main>
+        <div style="text-align: center; margin: 20px 0;">
+            <a href="#popular">Популярное</a> | 
+            <a href="#categories">Каталог</a> |  
+            <a href="#top">К началу</a>
+        </div>
+     <section id="popular" class="mb-5">
+            <h2>Популярные сорта чая:</h2>
+            <ol>
+                <li>Зеленые чаи
+                    <ol>
+                        <li>Шифэнь Лунцзин "Колодец дракона с Пика льва" - <strong>1200 ₽</strong></li>
+                        <li>Би Ло Чунь "Изумрудные Спирали Весны" - <strong>950 ₽</strong></li>
+                        <li>Жичжао Люйча, Шаньдун - <strong>850 ₽</strong></li>
+                        <li>Бай Му Дань "Белый пион" - <strong>1100 ₽</strong></li>
+                    </ol>
+                </li>
+                <li>Черные чаи
+                    <ol>
+                        <li>Тунму Цзинь Цзюнь Мэй «Золотые брови из деревни Тунму» - <strong>1800 ₽</strong></li>
+                        <li>Гу Шу Шайхун из Каньмацин - <strong>1600 ₽</strong></li>
+                    </ol>
+                </li>
+            </ol>
+        </section>
+
+        <section id="categories">
+            <h2 class="text-center mb-4">Каталог чая</h2>
+            
+            <div class="row">
+                <!-- Карточка 1 -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="0642_1.webp" class="card-img-top tea-card-img" alt="Тунму Цзинь Цзюнь Мэй">
+                        <div class="card-body">
+                            <h5 class="card-title">Тунму Цзинь Цзюнь Мэй</h5>
+                            <p class="card-text">«Золотые брови из деревни Тунму»</p>
+                            <p class="tea-price">1800 ₽ / 100г</p>
+                            <p class="card-text"><small>Элитный чёрный чай с медовыми нотами</small></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Карточка 2 -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="IMGP2558.webp" class="card-img-top tea-card-img" alt="Гу Шу Шайхун">
+                        <div class="card-body">
+                            <h5 class="card-title">Гу Шу Шайхун</h5>
+                            <p class="card-text">Из Каньмацин</p>
+                            <p class="tea-price">1600 ₽ / 100г</p>
+                            <p class="card-text"><small>Выдержанный чёрный чай со сладковатым послевкусием</small></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Карточка 3 -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="0705_1.webp" class="card-img-top tea-card-img" alt="Бай Му Дань">
+                        <div class="card-body">
+                            <h5 class="card-title">Бай Му Дань</h5>
+                            <p class="card-text">«Белый пион»</p>
+                            <p class="tea-price">1100 ₽ / 100г</p>
+                            <p class="card-text"><small>Нежный белый чай с цветочными нотами</small></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Карточка 4 -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="IMGP0550.webp" class="card-img-top tea-card-img" alt="Би Ло Чунь">
+                        <div class="card-body">
+                            <h5 class="card-title">Би Ло Чунь</h5>
+                            <p class="card-text">«Изумрудные Спирали Весны»</p>
+                            <p class="tea-price">950 ₽ / 100г</p>
+                            <p class="card-text"><small>Зеленый чай с фруктовым ароматом</small></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Карточка 5 -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="IMGP6233.webp" class="card-img-top tea-card-img" alt="Шифэнь Лунцзин">
+                        <div class="card-body">
+                            <h5 class="card-title">Шифэнь Лунцзин</h5>
+                            <p class="card-text">«Колодец дракона с Пика льва»</p>
+                            <p class="tea-price">1200 ₽ / 100г</p>
+                            <p class="card-text"><small>Классический зеленый чай с ореховыми нотами</small></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Карточка 6 -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="0544-2020_4.webp" class="card-img-top tea-card-img" alt="Жичжао Люйча">
+                        <div class="card-body">
+                            <h5 class="card-title">Жичжао Люйча</h5>
+                            <p class="card-text">Шаньдун</p>
+                            <p class="tea-price">850 ₽ / 100г</p>
+                            <p class="card-text"><small>Зеленый чай с провинции Шаньдун</small></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Карточка 7 -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="улун.jpg" class="card-img-top tea-card-img" alt="Да Ю Лин Цинсян">
+                        <div class="card-body">
+                            <h5 class="card-title">Да Ю Лин Цинсян</h5>
+                            <p class="card-text">«Улун из сада Да Ю»</p>
+                            <p class="tea-price">1400 ₽ / 100г</p>
+                            <p class="card-text"><small>Высокогорный улун с молочным ароматом</small></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Карточка 8 (дополнительная для 8 карточек) -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="пуэр.webp" class="card-img-top tea-card-img" alt="Пуэр">
+                        <div class="card-body">
+                            <h5 class="card-title">Шу Пуэр</h5>
+                            <p class="card-text">Выдержанный 2018</p>
+                            <p class="tea-price">1300 ₽ / 100г</p>
+                            <p class="card-text"><small>Землистый вкус с нотами сухофруктов</small></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div style="text-align: center; margin: 20px 0;">
+            <a href="#top">К началу</a>
+        </div>
+    </main> 
+    <footer>
+        <p>&copy; 2025 LanCha. Все права защищены.</p>
+    </footer>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
